@@ -331,7 +331,7 @@ func ChangedFilesDetailed(dir string) []FileChange {
 			label = "new"
 		case strings.HasPrefix(code, "A"):
 			label = "added"
-		case strings.HasPrefix(code, "D"):
+		case strings.Contains(code, "D"):
 			label = "deleted"
 		case strings.HasPrefix(code, "R"):
 			label = "renamed"

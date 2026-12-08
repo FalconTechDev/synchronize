@@ -8,37 +8,76 @@
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-term" viewBox="0 0 24 24"><path d="M4 17l6-5-6-5M12 19h8"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-diff" viewBox="0 0 24 24"><path d="M12 3v14M5 10h14M5 21h14"/></symbol>
+    <symbol id="i-fetch" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 7v10M18 9c0 5-6 4-12 8"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 8v5M12 16.5v.5"/><path d="M10.3 3.9L2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-min" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-max" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="1.5"/></symbol>
+    <symbol id="i-log" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
+  </defs>
+</svg>
+
 <header class="titlebar">
   <div class="tb-left">
     <img class="logo" src="logo.png" alt="">
     <span class="tb-name">synchronize</span>
     <span class="tb-ver" id="ver"></span>
   </div>
-  <div class="tb-right">
-    <button id="btn-watch" class="btn btn-quiet">
-      <span class="dot" id="watch-dot"></span><span id="watch-label">Idle</span>
+  <div class="tb-center">
+    <button id="btn-watch" class="watch" title="Sync enabled repositories on their schedule (W)">
+      <span class="dot" id="watch-dot"></span><span id="watch-label">Auto-sync off</span>
     </button>
   </div>
+  <div class="tb-right">
+    <button class="tb-btn" id="btn-settings" title="Settings (Ctrl+,)"><svg><use href="#i-gear"/></svg></button>
+    <span class="tb-sep"></span>
+    <button class="win-btn" id="win-min" title="Minimize"><svg><use href="#i-min"/></svg></button>
+    <button class="win-btn" id="win-max" title="Maximize"><svg><use href="#i-max"/></svg></button>
+    <button class="win-btn close" id="win-close" title="Close"><svg><use href="#i-x"/></svg></button>
+  </div>
 </header>
+
+<!-- ===================================================== boot ==== -->
+<div id="view-boot" class="boot">
+  <img src="logo.png" alt=""><div class="boot-bar"><i></i></div>
+</div>
 
 <!-- ===================================================== sign in ==== -->
 <div id="view-signin" class="signin-view hidden">
   <div class="signin-card">
     <img class="signin-logo" src="logo.png" alt="">
-    <h1>Welcome to synchronize</h1>
-    <p class="lead">Keep your repositories in step across every machine you work on.</p>
+    <h1>Connect GitHub</h1>
+    <p class="lead">synchronize keeps every repository in step across the machines you work on. It needs a token to push and clone.</p>
 
     <label class="field">
-      <span>GitHub Personal Access Token</span>
-      <input id="pat" type="password" placeholder="ghp_…" spellcheck="false" autocomplete="off">
+      <span>Personal access token</span>
+      <input id="pat" type="password" placeholder="ghp_… or github_pat_…" spellcheck="false" autocomplete="off">
     </label>
-    <button id="btn-signin" class="btn btn-primary btn-block">Connect account</button>
+    <button id="btn-signin" class="btn btn-primary btn-block btn-lg">Connect</button>
     <p id="signin-err" class="err"></p>
-    <p class="fine">
-      Needs the <code>repo</code> scope.
-      <a href="#" id="lnk-token">Create a token →</a><br>
-      It is stored only on this computer.
-    </p>
+    <ol class="steps">
+      <li><a href="#" id="lnk-token">Create a token on GitHub</a> with the <code>repo</code> scope.</li>
+      <li>Paste it above. It stays on this computer.</li>
+    </ol>
   </div>
 </div>
 
@@ -46,74 +85,73 @@
 <div id="view-main" class="shell hidden">
 
   <aside class="sidebar">
+    <div class="side-search">
+      <svg><use href="#i-search"/></svg>
+      <input id="search" placeholder="Filter repositories" spellcheck="false">
+      <kbd>Ctrl F</kbd>
+    </div>
     <div class="side-head">
-      <span>Repositories</span>
-      <button class="icon-btn" id="btn-add" title="Add repository">+</button>
+      <span>Repositories <b id="repo-count"></b></span>
+      <button class="icon-btn" id="btn-add" title="Add repository (Ctrl+N)"><svg><use href="#i-plus"/></svg></button>
     </div>
     <div class="side-list" id="side-list"></div>
     <div class="side-foot">
-      <button class="btn btn-block btn-quiet" id="btn-syncall">Sync all</button>
+      <div class="summary" id="summary"></div>
+      <div class="foot-row">
+        <button class="btn btn-quiet sq" id="btn-fetch" title="Check remotes for new commits (Ctrl+R)"><svg><use href="#i-fetch"/></svg></button>
+        <button class="btn btn-block" id="btn-syncall"><svg><use href="#i-sync"/></svg><span>Sync all</span></button>
+      </div>
     </div>
   </aside>
 
   <main class="content" id="content">
     <div class="blank" id="blank">
-      <div class="blank-mark">◈</div>
-      <h2>No repository selected</h2>
-      <p>Pick one on the left, or add your first.</p>
-      <button class="btn btn-primary" id="btn-add-2">Add repository</button>
+      <img class="blank-logo" src="logo.png" alt="">
+      <h2>No repositories yet</h2>
+      <p>Clone one from GitHub or point at a folder you already have.</p>
+      <button class="btn btn-primary" id="btn-add-2"><svg><use href="#i-plus"/></svg>Add repository</button>
     </div>
 
     <div class="detail hidden" id="detail">
       <div class="d-head">
-        <div>
+        <div class="d-title">
           <h1 id="d-name"></h1>
-          <div class="d-meta">
-            <span id="d-track"></span>
-            <span class="sep">·</span>
-            <span id="d-path" class="path"></span>
-          </div>
+          <div class="chips" id="d-chips"></div>
         </div>
         <div class="d-actions">
-          <button class="btn" id="d-pull">Pull</button>
-          <button class="btn" id="d-push">Push</button>
-          <button class="btn btn-primary" id="d-sync">Sync</button>
-          <button class="icon-btn" id="d-menu" title="More">⋯</button>
+          <button class="btn" id="d-pull" title="Pull (Ctrl+Shift+P)"><svg><use href="#i-down"/></svg><span>Pull</span></button>
+          <button class="btn" id="d-push" title="Push (Ctrl+Shift+U)"><svg><use href="#i-up"/></svg><span>Push</span></button>
+          <button class="btn btn-primary" id="d-sync" title="Commit, pull and push (Ctrl+S)"><svg><use href="#i-sync"/></svg><span>Sync</span></button>
+          <button class="icon-btn lg" id="d-menu" title="Repository settings"><svg><use href="#i-more"/></svg></button>
         </div>
       </div>
 
-      <div id="d-alert" class="alert hidden"></div>
-
-      <div class="stats">
-        <div class="stat" id="s-in">
-          <div class="stat-n">0</div><div class="stat-l">to pull</div>
-        </div>
-        <div class="stat" id="s-out">
-          <div class="stat-n">0</div><div class="stat-l">to push</div>
-        </div>
-        <div class="stat" id="s-dirty">
-          <div class="stat-n">0</div><div class="stat-l">uncommitted</div>
-        </div>
-        <div class="stat wide">
-          <div class="stat-n small" id="s-sync">never</div><div class="stat-l">last synced</div>
+      <div class="d-path">
+        <span id="d-path" class="path" title="Open folder"></span>
+        <div class="tools">
+          <button class="tool" id="t-folder" title="Open folder"><svg><use href="#i-folder"/></svg>Folder</button>
+          <button class="tool" id="t-term" title="Open terminal here"><svg><use href="#i-term"/></svg>Terminal</button>
+          <button class="tool" id="t-code" title="Open in VS Code"><svg><use href="#i-code"/></svg>VS Code</button>
+          <button class="tool" id="t-gh" title="Open on GitHub"><svg><use href="#i-gh"/></svg>GitHub</button>
         </div>
       </div>
 
-      <div class="panels">
-        <section class="panel" id="p-pending">
-          <h3>Pending</h3>
-          <div id="pending-body"></div>
-        </section>
+      <div id="d-hero" class="hero"></div>
 
-        <section class="panel">
-          <h3>Uncommitted changes <span class="count" id="files-count"></span></h3>
+      <div class="panels" id="panels">
+        <section class="panel" id="p-files">
+          <h3>Changes <span class="count" id="files-count"></span>
+            <button class="link-btn" id="btn-diff"><svg><use href="#i-diff"/></svg>View diff</button></h3>
           <div id="files-body" class="filelist"></div>
         </section>
-
-        <section class="panel">
-          <h3>Recent commits</h3>
-          <div id="commits-body" class="commits"></div>
-        </section>
+          <section class="panel" id="p-pending">
+            <h3>Waiting</h3>
+            <div id="pending-body"></div>
+          </section>
+          <section class="panel" id="p-hist">
+            <h3>History</h3>
+            <div id="commits-body" class="commits"></div>
+          </section>
       </div>
     </div>
   </main>
@@ -121,31 +159,38 @@
 
 <!-- ===================================================== log ==== -->
 <footer class="statusbar" id="statusbar">
-  <button class="sb-toggle" id="sb-toggle">
-    <span class="caret" id="sb-caret">▴</span> Activity
+  <button class="sb-toggle" id="sb-toggle" title="Activity log (Ctrl+L)">
+    <svg><use href="#i-log"/></svg> Activity <span class="caret" id="sb-caret">▴</span>
   </button>
   <span class="sb-last" id="sb-last"></span>
+  <span class="sb-acct" id="sb-acct"></span>
 </footer>
-<div class="logpane hidden" id="logpane"><div id="log" class="log"></div></div>
+<div class="logpane hidden" id="logpane">
+  <div class="log-head"><span>Activity</span><button class="link-btn" id="log-clear">Clear</button></div>
+  <div id="log" class="log"></div>
+</div>
 
 <!-- ===================================================== add ==== -->
 <div id="modal-add" class="modal hidden">
   <div class="sheet">
-    <h2>Add a repository</h2>
-    <div class="tabs">
-      <button class="tab active" data-tab="clone">Clone from GitHub</button>
-      <button class="tab" data-tab="local">Existing folder</button>
+    <div class="sheet-head"><h2>Add a repository</h2><button class="icon-btn" data-close><svg><use href="#i-x"/></svg></button></div>
+    <div class="seg">
+      <button class="seg-b active" data-tab="clone">Clone from GitHub</button>
+      <button class="seg-b" data-tab="local">Existing folder</button>
     </div>
 
     <div class="tabpane" id="pane-clone">
       <label class="field">
         <span>Repository</span>
-        <select id="gh-list"><option>loading…</option></select>
+        <div class="pick">
+          <input id="gh-filter" placeholder="Search your repositories" spellcheck="false">
+          <div class="pick-list" id="gh-list"></div>
+        </div>
       </label>
       <label class="field">
         <span>Clone into</span>
         <div class="row">
-          <input id="clone-dest" placeholder="(your home folder)" spellcheck="false">
+          <input id="clone-dest" placeholder="Your home folder" spellcheck="false">
           <button class="btn" id="btn-browse-dest">Browse…</button>
         </div>
       </label>
@@ -153,7 +198,7 @@
 
     <div class="tabpane hidden" id="pane-local">
       <label class="field">
-        <span>Folder (must already be a git repository)</span>
+        <span>Folder with a git repository</span>
         <div class="row">
           <input id="local-path" placeholder="C:\path\to\repo" spellcheck="false">
           <button class="btn" id="btn-browse">Browse…</button>
@@ -163,49 +208,99 @@
 
     <p id="add-err" class="err"></p>
     <div class="sheet-actions">
-      <button class="btn btn-quiet" onclick="closeAdd()">Cancel</button>
+      <button class="btn btn-quiet" data-close>Cancel</button>
       <button class="btn btn-primary" id="btn-add-confirm">Add repository</button>
     </div>
   </div>
 </div>
 
-<!-- ===================================================== settings ==== -->
+<!-- ===================================================== repo settings ==== -->
 <div id="modal-cfg" class="modal hidden">
   <div class="sheet">
-    <h2 id="cfg-title">Settings</h2>
-    <label class="field">
-      <span>Sync every</span>
-      <div class="row">
-        <input id="cfg-interval" type="number" min="1" max="1440">
-        <span class="suffix">minutes</span>
+    <div class="sheet-head"><h2 id="cfg-title">Settings</h2><button class="icon-btn" data-close><svg><use href="#i-x"/></svg></button></div>
+    <label class="switch-row">
+      <div><b>Auto-sync</b><small>Include this repository when auto-sync is on.</small></div>
+      <input id="cfg-enabled" type="checkbox" class="switch">
+    </label>
+    <div class="field-row">
+      <div><b>Interval</b><small>How often auto-sync visits it.</small></div>
+      <div class="interval" id="cfg-interval">
+        <button data-m="1">1m</button><button data-m="5">5m</button><button data-m="15">15m</button>
+        <button data-m="30">30m</button><button data-m="60">1h</button>
+        <input type="number" min="1" max="1440" id="cfg-custom" title="Custom, minutes">
       </div>
-    </label>
-    <label class="check">
-      <input id="cfg-enabled" type="checkbox">
-      <span>Include in automatic syncing</span>
-    </label>
+    </div>
+    <div class="field-row">
+      <div><b>Moved the folder?</b><small id="cfg-path"></small></div>
+      <button class="btn" id="cfg-relocate">Locate…</button>
+    </div>
     <div class="sheet-actions spread">
-      <button class="btn btn-danger" id="cfg-remove">Remove repository</button>
+      <button class="btn btn-danger" id="cfg-remove">Remove from list</button>
       <div class="row">
-        <button class="btn btn-quiet" onclick="closeCfg()">Cancel</button>
+        <button class="btn btn-quiet" data-close>Cancel</button>
         <button class="btn btn-primary" id="cfg-save">Save</button>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ===================================================== diff ==== -->
-<div id="modal-diff" class="modal hidden">
-  <div class="sheet sheet-wide">
-    <h2 id="diff-title">Changes</h2>
-    <pre id="diff-body" class="diff"></pre>
-    <div class="sheet-actions">
-      <button class="btn btn-quiet" onclick="closeDiff()">Close</button>
+<!-- ===================================================== app settings ==== -->
+<div id="modal-app" class="modal hidden">
+  <div class="sheet">
+    <div class="sheet-head"><h2>Settings</h2><button class="icon-btn" data-close><svg><use href="#i-x"/></svg></button></div>
+    <label class="switch-row">
+      <div><b>Start auto-sync on launch</b><small>Turn auto-sync on as soon as the app opens.</small></div>
+      <input id="pref-watch" type="checkbox" class="switch">
+    </label>
+    <label class="switch-row">
+      <div><b>Start with Windows</b><small>Open minimized when you sign in to Windows.</small></div>
+      <input id="pref-boot" type="checkbox" class="switch">
+    </label>
+    <label class="field" style="margin-top:14px">
+      <span>GitHub token — paste a new one to replace the current token
+        (<a href="#" id="lnk-token2" style="color:var(--accent)">create</a>)</span>
+      <div class="row">
+        <input id="pat2" type="password" placeholder="ghp_… or github_pat_…" spellcheck="false" autocomplete="off">
+        <button class="btn btn-primary" id="btn-pat2">Replace</button>
+      </div>
+    </label>
+    <div class="kv">
+      <div><span>Account</span><b id="app-acct">—</b></div>
+      <div><span>Commit identity</span><b id="app-ident">—</b></div>
+      <div><span>Config folder</span><b id="app-dir" class="path" title="Open config folder" style="cursor:pointer;color:var(--accent)"></b></div>
+      <div><span>Version</span><b id="app-ver"></b></div>
+    </div>
+    <div class="sheet-actions spread">
+      <button class="btn btn-danger" id="btn-signout">Sign out</button>
+      <button class="btn btn-quiet" data-close>Done</button>
     </div>
   </div>
 </div>
 
-<div id="toast" class="toast hidden"></div>
+<!-- ===================================================== diff ==== -->
+<div id="modal-diff" class="modal hidden">
+  <div class="sheet sheet-diff">
+    <div class="sheet-head"><h2 id="diff-title">Changes</h2><button class="icon-btn" data-close><svg><use href="#i-x"/></svg></button></div>
+    <div class="diffwrap">
+      <div class="diff-files" id="diff-files"></div>
+      <pre id="diff-body" class="diff"></pre>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================== confirm ==== -->
+<div id="modal-confirm" class="modal hidden">
+  <div class="sheet sheet-sm">
+    <h2 id="cf-title"></h2>
+    <p class="cf-text" id="cf-text"></p>
+    <div class="sheet-actions">
+      <button class="btn btn-quiet" id="cf-no">Cancel</button>
+      <button class="btn btn-danger solid" id="cf-yes">Remove</button>
+    </div>
+  </div>
+</div>
+
+<div id="toasts" class="toasts"></div>
 <script src="app.js"></script>
 </body>
 </html>

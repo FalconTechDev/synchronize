@@ -31,3 +31,4 @@ desktop.ini
 # Test artifacts
 /tmp/
 testdata/tmp/
+cmd/syn-app/build/windows/installer/tmp/

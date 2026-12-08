@@ -35,6 +35,9 @@ func (a *App) startup(ctx context.Context) {
 	a.ctx = ctx
 	a.reload()
 	go a.logPump()
+	if loadPrefs().WatchOnLaunch && a.cfg != nil {
+		a.ToggleWatch()
+	}
 }
 
 func (a *App) reload() {
@@ -173,6 +176,7 @@ func humanAgo(t time.Time) string {
 // ------------------------------------------------------------------ actions
 
 type OpResult struct {
+	Repo    string   `json:"repo"`
 	OK      bool     `json:"ok"`
 	Summary string   `json:"summary"`
 	Lines   []string `json:"lines"`
@@ -184,7 +188,7 @@ func (a *App) run(name string, op func(*syn.Repo) syn.Result) OpResult {
 	repo := a.cfg.Find(name)
 	if repo == nil {
 		a.mu.Unlock()
-		return OpResult{Error: fmt.Sprintf("repo %q is not registered", name)}
+		return OpResult{Repo: name, Error: fmt.Sprintf("repo %q is not registered", name)}
 	}
 	a.busy[name] = true
 	a.mu.Unlock()
@@ -196,7 +200,7 @@ func (a *App) run(name string, op func(*syn.Repo) syn.Result) OpResult {
 	delete(a.busy, name)
 	a.mu.Unlock()
 
-	out := OpResult{OK: res.OK(), Summary: res.Summary()}
+	out := OpResult{Repo: name, OK: res.OK(), Summary: res.Summary()}
 	out.Lines = append(out.Lines, res.PulledLog...)
 	out.Lines = append(out.Lines, res.PushedLog...)
 	if res.Err != nil {
@@ -333,7 +337,7 @@ func (a *App) GetDetail(name string) (RepoDetail, error) {
 }
 
 func (a *App) OpenFolder(path string) {
-	runtime.BrowserOpenURL(a.ctx, "file:///"+filepath.ToSlash(path))
+	_ = a.RevealFolder(path)
 }
 
 func (a *App) OpenOnGitHub(slug string) {
