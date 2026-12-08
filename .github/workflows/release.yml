@@ -110,3 +110,45 @@ jobs:
             checksums-${{ matrix.goos }}-${{ matrix.goarch }}.txt
             ${{ matrix.goos == 'windows' && 'syn-setup.exe' || '' }}
           generate_release_notes: true
+
+  # The desktop GUI (cmd/syn-app), built with Wails into an exe and an NSIS installer.
+  app:
+    runs-on: windows-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25'
+
+      - name: Install Wails and NSIS
+        shell: pwsh
+        run: |
+          go install github.com/wailsapp/wails/v2/cmd/wails@v2.15.0
+          choco install nsis -y --no-progress
+
+      - name: Build
+        shell: pwsh
+        working-directory: cmd/syn-app
+        run: |
+          $env:PATH += ";C:\Program Files (x86)\NSIS"
+          wails build -clean -nsis -ldflags "-X main.Version=$env:TAG"
+          Copy-Item build\bin\syn-app.exe ..\..\syn-app.exe
+          Copy-Item build\bin\syn-app-amd64-installer.exe ..\..\syn-app-setup.exe
+
+      - name: Checksums
+        shell: bash
+        run: sha256sum syn-app.exe syn-app-setup.exe | tee checksums-app.txt
+
+      - name: Upload to release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.TAG }}
+          files: |
+            syn-app.exe
+            syn-app-setup.exe
+            checksums-app.txt

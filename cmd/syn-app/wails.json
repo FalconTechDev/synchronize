@@ -9,7 +9,7 @@
   },
   "info": {
     "productName": "synchronize",
-    "productVersion": "1.0.1",
+    "productVersion": "1.5.0",
     "companyName": "FalconTechDev",
     "copyright": "MIT License",
     "comments": "Automatic git sync across your machines"
